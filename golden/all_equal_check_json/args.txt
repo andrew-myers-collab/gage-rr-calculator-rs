@@ -1,0 +1,4 @@
+check
+golden/inputs/all_equal.csv
+--format
+json

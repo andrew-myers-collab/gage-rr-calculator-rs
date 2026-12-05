@@ -1,0 +1,30 @@
+file: golden/inputs/perfect.csv
+design: 2 parts x 2 operators x 2 trials (8 readings)
+
+method: avr
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)               0           0            0.0         0.0
+Reproducibility (AV)             0           0            0.0         0.0
+GRR                              0           0            0.0         0.0
+Part (PV)                   0.7812      0.8839          100.0       100.0
+Total                       0.7812      0.8839          100.0       100.0
+ndc: inf
+result: acceptable (%GRR 0.0 %; ndc inf)
+
+method: anova
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)               0           0            0.0         0.0
+Reproducibility (AV)             0           0            0.0         0.0
+Operator                         0           0            0.0         0.0
+Part x Operator                  0           0            0.0         0.0
+GRR                              0           0            0.0         0.0
+Part (PV)                   0.7812      0.8839          100.0       100.0
+Total                       0.7812      0.8839          100.0       100.0
+ndc: inf
+result: acceptable (%GRR 0.0 %; ndc inf)
+
+findings:
+  GRR012 info: study is smaller than the usual 10 parts x 3 operators x 3 trials
+  GRR013 info: anova: interaction pooled (p 1.0000 >= alpha 0.05)
+
+result: avr acceptable, anova acceptable

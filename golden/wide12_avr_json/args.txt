@@ -1,0 +1,6 @@
+study
+golden/inputs/wide12.csv
+--method
+avr
+--format
+json

@@ -1,0 +1,146 @@
+{
+  "design": {
+    "operators": 2,
+    "parts": 2,
+    "trials": 2
+  },
+  "file": "golden/inputs/perfect.csv",
+  "findings": [
+    {
+      "id": "GRR012",
+      "message": "study is smaller than the usual 10 parts x 3 operators x 3 trials",
+      "severity": "info"
+    },
+    {
+      "id": "GRR013",
+      "message": "anova: interaction pooled (p 1.0000 >= alpha 0.05)",
+      "severity": "info"
+    }
+  ],
+  "methods": {
+    "anova": {
+      "components": {
+        "av": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "grr": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "op": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "part": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "std_dev": 0.883883,
+          "variance": 0.78125
+        },
+        "po": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "rep": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "std_dev": 0.883883,
+          "variance": 0.78125
+        }
+      },
+      "details": {
+        "alpha": 0.05,
+        "df": {
+          "error": 4,
+          "operator": 1,
+          "part": 1,
+          "part_operator": 1
+        },
+        "f_po": 0.0,
+        "ms": {
+          "error": 0.0,
+          "operator": 0.0,
+          "part": 3.125,
+          "part_operator": 0.0
+        },
+        "p_po": 1.0,
+        "pooled": true,
+        "ss": {
+          "error": 0.0,
+          "operator": 0.0,
+          "part": 3.125,
+          "part_operator": 0.0,
+          "total": 3.125
+        }
+      },
+      "grr_pct": 0.0,
+      "method": "anova",
+      "ndc": null,
+      "result": "acceptable"
+    },
+    "avr": {
+      "components": {
+        "av": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "grr": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "part": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "std_dev": 0.883875,
+          "variance": 0.781235
+        },
+        "rep": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "std_dev": 0.883875,
+          "variance": 0.781235
+        }
+      },
+      "details": {
+        "av": 0.0,
+        "ev": 0.0,
+        "grr": 0.0,
+        "pv": 0.883875,
+        "r_barbar": 0.0,
+        "rp": 1.25,
+        "tv": 0.883875,
+        "ucl_r": 0.0,
+        "x_diff": 0.0
+      },
+      "grr_pct": 0.0,
+      "method": "avr",
+      "ndc": null,
+      "result": "acceptable"
+    }
+  }
+}

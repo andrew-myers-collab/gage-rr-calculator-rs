@@ -1,0 +1,11 @@
+{
+  "design": {},
+  "file": "golden/inputs/missing_col.csv",
+  "findings": [
+    {
+      "id": "GRR001",
+      "message": "missing column: trial",
+      "severity": "error"
+    }
+  ]
+}

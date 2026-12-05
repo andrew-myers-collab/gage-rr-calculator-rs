@@ -1,0 +1,17 @@
+{
+  "design": {},
+  "file": "golden/inputs/wide12.csv",
+  "findings": [
+    {
+      "id": "GRR012",
+      "message": "study is smaller than the usual 10 parts x 3 operators x 3 trials",
+      "severity": "info"
+    },
+    {
+      "id": "GRR015",
+      "message": "avr needs 2 to 10 parts; avr skipped",
+      "severity": "info"
+    }
+  ],
+  "methods": {}
+}

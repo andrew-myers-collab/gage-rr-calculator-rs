@@ -1,0 +1,4 @@
+check
+golden/inputs/messy.csv
+--format
+json

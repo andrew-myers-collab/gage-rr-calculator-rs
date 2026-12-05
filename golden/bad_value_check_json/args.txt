@@ -1,0 +1,4 @@
+check
+golden/inputs/bad_value.csv
+--format
+json

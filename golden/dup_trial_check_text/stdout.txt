@@ -1,0 +1,4 @@
+file: golden/inputs/dup_trial.csv
+findings:
+  GRR003 error: cell P1/A repeats trial number 1
+  GRR003 error: cell P2/B has 3 trials; most cells have 2

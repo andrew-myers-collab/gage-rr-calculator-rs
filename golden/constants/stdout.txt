@@ -1,0 +1,21 @@
+constant  index  value
+--------  -----  ------
+K1        2      0.8862
+K1        3      0.5908
+(K1 is indexed by trials)
+K2        2      0.7071
+K2        3      0.5231
+(K2 is indexed by operators)
+K3        2      0.7071
+K3        3      0.5231
+K3        4      0.4467
+K3        5      0.403
+K3        6      0.3742
+K3        7      0.3534
+K3        8      0.3375
+K3        9      0.3249
+K3        10     0.3146
+(K3 is indexed by parts)
+D4        2      3.267
+D4        3      2.574
+(D4 is indexed by trials)

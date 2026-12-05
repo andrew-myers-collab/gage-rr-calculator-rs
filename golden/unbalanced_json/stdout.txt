@@ -1,0 +1,12 @@
+{
+  "design": {},
+  "file": "golden/inputs/unbalanced.csv",
+  "findings": [
+    {
+      "id": "GRR003",
+      "message": "cell P10/C has 2 trials; most cells have 3",
+      "severity": "error"
+    }
+  ],
+  "methods": {}
+}

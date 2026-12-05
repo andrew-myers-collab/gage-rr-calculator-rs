@@ -1,0 +1,4 @@
+study
+golden/inputs/marginal.csv
+--tolerance
+2.0

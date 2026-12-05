@@ -1,0 +1,2 @@
+study
+golden/inputs/marginal.csv

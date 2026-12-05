@@ -1,0 +1,6 @@
+study
+golden/inputs/messy.csv
+--method
+anova
+--format
+json

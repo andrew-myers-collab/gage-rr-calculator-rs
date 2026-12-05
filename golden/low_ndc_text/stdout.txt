@@ -1,0 +1,33 @@
+file: golden/inputs/low_ndc.csv
+design: 5 parts x 3 operators x 3 trials (45 readings)
+tolerance: 0.5
+
+method: avr
+source                    variance     std_dev  %contribution  %study_var  %tolerance
+Repeatability (EV)        0.001155     0.03399           43.2        65.7        40.8
+Reproducibility (AV)     0.0001355     0.01164            5.1        22.5        14.0
+GRR                       0.001291     0.03593           48.2        69.5        43.1
+Part (PV)                 0.001385     0.03721           51.8        71.9        44.7
+Total                     0.002675     0.05172          100.0       100.0        62.1
+ndc: 1
+result: not acceptable (%GRR 69.5 %; ndc 1)
+
+method: anova
+source                    variance     std_dev  %contribution  %study_var  %tolerance
+Repeatability (EV)        0.001104     0.03323           42.4        65.1        39.9
+Reproducibility (AV)     0.0001467     0.01211            5.6        23.7        14.5
+Operator                 0.0001467     0.01211            5.6        23.7        14.5
+Part x Operator                  0           0            0.0         0.0         0.0
+GRR                       0.001251     0.03537           48.0        69.3        42.4
+Part (PV)                 0.001355     0.03681           52.0        72.1        44.2
+Total                     0.002606     0.05105          100.0       100.0        61.3
+ndc: 1
+result: not acceptable (%GRR 69.3 %; ndc 1)
+
+findings:
+  GRR012 info: study is smaller than the usual 10 parts x 3 operators x 3 trials
+  GRR011 warning: avr: ndc 1 is below 5
+  GRR013 info: anova: interaction pooled (p 0.6856 >= alpha 0.05)
+  GRR011 warning: anova: ndc 1 is below 5
+
+result: avr not acceptable, anova not acceptable

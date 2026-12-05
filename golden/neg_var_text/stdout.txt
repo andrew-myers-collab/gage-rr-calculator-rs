@@ -1,0 +1,32 @@
+file: golden/inputs/neg_var.csv
+design: 3 parts x 2 operators x 3 trials (18 readings)
+
+method: avr
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)         0.03878      0.1969            1.2        10.8
+Reproducibility (AV)             0           0            0.0         0.0
+GRR                        0.03878      0.1969            1.2        10.8
+Part (PV)                    3.257       1.805           98.8        99.4
+Total                        3.296       1.815          100.0       100.0
+ndc: 12
+result: marginal (%GRR 10.8 %; ndc 12)
+
+method: anova
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)            0.03      0.1732            0.9         9.3
+Reproducibility (AV)        0.4902      0.7001           14.2        37.7
+Operator                         0           0            0.0         0.0
+Part x Operator             0.4902      0.7001           14.2        37.7
+GRR                         0.5202      0.7212           15.1        38.8
+Part (PV)                    2.934       1.713           84.9        92.2
+Total                        3.455       1.859          100.0       100.0
+ndc: 3
+result: not acceptable (%GRR 38.8 %; ndc 3)
+
+findings:
+  GRR012 info: study is smaller than the usual 10 parts x 3 operators x 3 trials
+  GRR014 warning: avr: reproducibility estimate was negative and set to 0
+  GRR014 warning: anova: operator variance estimate was negative and set to 0
+  GRR011 warning: anova: ndc 3 is below 5
+
+result: avr marginal, anova not acceptable

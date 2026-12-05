@@ -1,0 +1,2 @@
+findings:
+  GRR003 error: cell P10/C has 2 trials; most cells have 3

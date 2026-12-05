@@ -1,0 +1,4 @@
+check
+golden/inputs/missing_col.csv
+--format
+json

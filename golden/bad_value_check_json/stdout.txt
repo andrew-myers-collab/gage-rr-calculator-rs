@@ -1,0 +1,26 @@
+{
+  "design": {},
+  "file": "golden/inputs/bad_value.csv",
+  "findings": [
+    {
+      "id": "GRR002",
+      "message": "line 3: value is not a finite number",
+      "severity": "error"
+    },
+    {
+      "id": "GRR003",
+      "message": "line 4: blank value for part P1, operator B, trial 1",
+      "severity": "error"
+    },
+    {
+      "id": "GRR002",
+      "message": "line 5: trial is not an integer >= 1",
+      "severity": "error"
+    },
+    {
+      "id": "GRR002",
+      "message": "line 6: empty part or operator",
+      "severity": "error"
+    }
+  ]
+}

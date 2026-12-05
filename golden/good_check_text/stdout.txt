@@ -1,0 +1,4 @@
+file: golden/inputs/good.csv
+design: 10 parts, 3 operators, 3 trials, 30 cells
+findings:
+  GRR010 warning: cell P06/C range 0.121 is above UCL_R 0.1199

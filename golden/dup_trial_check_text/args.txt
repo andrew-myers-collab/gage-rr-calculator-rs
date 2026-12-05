@@ -1,0 +1,2 @@
+check
+golden/inputs/dup_trial.csv

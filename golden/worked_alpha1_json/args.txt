@@ -1,0 +1,6 @@
+study
+golden/inputs/worked.csv
+--alpha
+1
+--format
+json

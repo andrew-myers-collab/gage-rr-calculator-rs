@@ -1,0 +1,30 @@
+file: golden/inputs/worked.csv
+design: 2 parts x 2 operators x 2 trials (8 readings)
+
+method: avr
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)         0.03141      0.1772            1.5        12.2
+Reproducibility (AV)       0.07214      0.2686            3.4        18.5
+GRR                         0.1036      0.3218            4.9        22.2
+Part (PV)                        2       1.414           95.1        97.5
+Total                        2.104        1.45          100.0       100.0
+ndc: 6
+result: marginal (%GRR 22.2 %; ndc 6)
+
+method: anova
+source                    variance     std_dev  %contribution  %study_var
+Repeatability (EV)           0.016      0.1265            0.8         8.8
+Reproducibility (AV)         0.076      0.2757            3.6        19.1
+Operator                     0.076      0.2757            3.6        19.1
+Part x Operator                  0           0            0.0         0.0
+GRR                          0.092      0.3033            4.4        21.0
+Part (PV)                    1.996       1.413           95.6        97.8
+Total                        2.088       1.445          100.0       100.0
+ndc: 6
+result: marginal (%GRR 21.0 %; ndc 6)
+
+findings:
+  GRR012 info: study is smaller than the usual 10 parts x 3 operators x 3 trials
+  GRR013 info: anova: interaction pooled (p 1.0000 >= alpha 0.05)
+
+result: avr marginal, anova marginal

@@ -1,0 +1,11 @@
+{
+  "design": {},
+  "file": "golden/inputs/all_equal.csv",
+  "findings": [
+    {
+      "id": "GRR004",
+      "message": "all values are equal; no variation to study",
+      "severity": "error"
+    }
+  ]
+}

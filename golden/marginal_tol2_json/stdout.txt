@@ -1,0 +1,158 @@
+{
+  "design": {
+    "operators": 3,
+    "parts": 10,
+    "trials": 3
+  },
+  "file": "golden/inputs/marginal.csv",
+  "findings": [
+    {
+      "id": "GRR010",
+      "message": "cell P06/C range 0.605 is above UCL_R 0.5997",
+      "severity": "warning"
+    },
+    {
+      "id": "GRR013",
+      "message": "anova: interaction pooled (p 0.4088 >= alpha 0.05)",
+      "severity": "info"
+    }
+  ],
+  "methods": {
+    "anova": {
+      "components": {
+        "av": {
+          "pct_contribution": 0.086726,
+          "pct_study_var": 2.944931,
+          "pct_tolerance": 8.982281,
+          "std_dev": 0.029941,
+          "variance": 0.000896
+        },
+        "grr": {
+          "pct_contribution": 1.982375,
+          "pct_study_var": 14.079684,
+          "pct_tolerance": 42.944189,
+          "std_dev": 0.143147,
+          "variance": 0.020491
+        },
+        "op": {
+          "pct_contribution": 0.086726,
+          "pct_study_var": 2.944931,
+          "pct_tolerance": 8.982281,
+          "std_dev": 0.029941,
+          "variance": 0.000896
+        },
+        "part": {
+          "pct_contribution": 98.017625,
+          "pct_study_var": 99.003851,
+          "pct_tolerance": 301.969847,
+          "std_dev": 1.006566,
+          "variance": 1.013175
+        },
+        "po": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "pct_tolerance": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "rep": {
+          "pct_contribution": 1.895649,
+          "pct_study_var": 13.768256,
+          "pct_tolerance": 41.994309,
+          "std_dev": 0.139981,
+          "variance": 0.019595
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "pct_tolerance": 305.008183,
+          "std_dev": 1.016694,
+          "variance": 1.033667
+        }
+      },
+      "details": {
+        "alpha": 0.05,
+        "df": {
+          "error": 60,
+          "operator": 2,
+          "part": 9,
+          "part_operator": 18
+        },
+        "f_po": 1.06372,
+        "ms": {
+          "error": 0.019311,
+          "operator": 0.046488,
+          "part": 9.138174,
+          "part_operator": 0.020541
+        },
+        "p_po": 0.408763,
+        "pooled": true,
+        "ss": {
+          "error": 1.158644,
+          "operator": 0.092977,
+          "part": 82.243562,
+          "part_operator": 0.369742,
+          "total": 83.864924
+        }
+      },
+      "grr_pct": 42.944189,
+      "method": "anova",
+      "ndc": 9,
+      "result": "not acceptable"
+    },
+    "avr": {
+      "components": {
+        "av": {
+          "pct_contribution": 0.058489,
+          "pct_study_var": 2.418441,
+          "pct_tolerance": 8.929293,
+          "std_dev": 0.029764,
+          "variance": 0.000886
+        },
+        "grr": {
+          "pct_contribution": 1.309173,
+          "pct_study_var": 11.44191,
+          "pct_tolerance": 42.245472,
+          "std_dev": 0.140818,
+          "variance": 0.01983
+        },
+        "part": {
+          "pct_contribution": 98.690827,
+          "pct_study_var": 99.343257,
+          "pct_tolerance": 366.79214,
+          "std_dev": 1.22264,
+          "variance": 1.49485
+        },
+        "rep": {
+          "pct_contribution": 1.250685,
+          "pct_study_var": 11.183401,
+          "pct_tolerance": 41.291012,
+          "std_dev": 0.137637,
+          "variance": 0.018944
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "pct_tolerance": 369.216947,
+          "std_dev": 1.230723,
+          "variance": 1.514679
+        }
+      },
+      "details": {
+        "av": 0.029764,
+        "ev": 0.137637,
+        "grr": 0.140818,
+        "pv": 1.22264,
+        "r_barbar": 0.232967,
+        "rp": 3.886333,
+        "tv": 1.230723,
+        "ucl_r": 0.599656,
+        "x_diff": 0.074467
+      },
+      "grr_pct": 42.245472,
+      "method": "avr",
+      "ndc": 12,
+      "result": "not acceptable"
+    }
+  }
+}

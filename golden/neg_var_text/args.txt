@@ -1,0 +1,2 @@
+study
+golden/inputs/neg_var.csv

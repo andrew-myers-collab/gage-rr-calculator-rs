@@ -1,0 +1,6 @@
+study
+golden/inputs/worked.csv
+--tolerance
+4.0
+--format
+json

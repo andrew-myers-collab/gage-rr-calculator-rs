@@ -1,0 +1,11 @@
+note,"value",operator,part,trial
+"a, b",10.0,A,P1,1
+
+x,10.2,A,P1,2
+"q""",12.0,A,P2,1
+, ,  , ,
+x,12.2,A,P2,2,extra
+x,10.4,B,P1,1
+x,10.6,B,P1,2
+x,12.4,B,P2,1
+x,12.6,B,P2,2

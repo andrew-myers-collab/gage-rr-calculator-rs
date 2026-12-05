@@ -1,0 +1,158 @@
+{
+  "design": {
+    "operators": 2,
+    "parts": 2,
+    "trials": 2
+  },
+  "file": "golden/inputs/worked.csv",
+  "findings": [
+    {
+      "id": "GRR012",
+      "message": "study is smaller than the usual 10 parts x 3 operators x 3 trials",
+      "severity": "info"
+    },
+    {
+      "id": "GRR013",
+      "message": "anova: interaction pooled (p 1.0000 >= alpha 0.05)",
+      "severity": "info"
+    }
+  ],
+  "methods": {
+    "anova": {
+      "components": {
+        "av": {
+          "pct_contribution": 3.639847,
+          "pct_study_var": 19.078382,
+          "pct_tolerance": 41.352146,
+          "std_dev": 0.275681,
+          "variance": 0.076
+        },
+        "grr": {
+          "pct_contribution": 4.40613,
+          "pct_study_var": 20.990784,
+          "pct_tolerance": 45.497253,
+          "std_dev": 0.303315,
+          "variance": 0.092
+        },
+        "op": {
+          "pct_contribution": 3.639847,
+          "pct_study_var": 19.078382,
+          "pct_tolerance": 41.352146,
+          "std_dev": 0.275681,
+          "variance": 0.076
+        },
+        "part": {
+          "pct_contribution": 95.59387,
+          "pct_study_var": 97.772118,
+          "pct_tolerance": 211.919796,
+          "std_dev": 1.412799,
+          "variance": 1.996
+        },
+        "po": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "pct_tolerance": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "rep": {
+          "pct_contribution": 0.766284,
+          "pct_study_var": 8.753762,
+          "pct_tolerance": 18.973666,
+          "std_dev": 0.126491,
+          "variance": 0.016
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "pct_tolerance": 216.748702,
+          "std_dev": 1.444991,
+          "variance": 2.088
+        }
+      },
+      "details": {
+        "alpha": 0.05,
+        "df": {
+          "error": 4,
+          "operator": 1,
+          "part": 1,
+          "part_operator": 1
+        },
+        "f_po": 0.0,
+        "ms": {
+          "error": 0.02,
+          "operator": 0.32,
+          "part": 8.0,
+          "part_operator": 0.0
+        },
+        "p_po": 1.0,
+        "pooled": true,
+        "ss": {
+          "error": 0.08,
+          "operator": 0.32,
+          "part": 8.0,
+          "part_operator": 0.0,
+          "total": 8.4
+        }
+      },
+      "grr_pct": 45.497253,
+      "method": "anova",
+      "ndc": 6,
+      "result": "not acceptable"
+    },
+    "avr": {
+      "components": {
+        "av": {
+          "pct_contribution": 3.429724,
+          "pct_study_var": 18.519515,
+          "pct_tolerance": 40.289721,
+          "std_dev": 0.268598,
+          "variance": 0.072145
+        },
+        "grr": {
+          "pct_contribution": 4.923126,
+          "pct_study_var": 22.188119,
+          "pct_tolerance": 48.270871,
+          "std_dev": 0.321806,
+          "variance": 0.103559
+        },
+        "part": {
+          "pct_contribution": 95.076874,
+          "pct_study_var": 97.507371,
+          "pct_tolerance": 212.13,
+          "std_dev": 1.4142,
+          "variance": 1.999962
+        },
+        "rep": {
+          "pct_contribution": 1.493402,
+          "pct_study_var": 12.220483,
+          "pct_tolerance": 26.586,
+          "std_dev": 0.17724,
+          "variance": 0.031414
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "pct_tolerance": 217.552784,
+          "std_dev": 1.450352,
+          "variance": 2.103521
+        }
+      },
+      "details": {
+        "av": 0.268598,
+        "ev": 0.17724,
+        "grr": 0.321806,
+        "pv": 1.4142,
+        "r_barbar": 0.2,
+        "rp": 2.0,
+        "tv": 1.450352,
+        "ucl_r": 0.6534,
+        "x_diff": 0.4
+      },
+      "grr_pct": 48.270871,
+      "method": "avr",
+      "ndc": 6,
+      "result": "not acceptable"
+    }
+  }
+}

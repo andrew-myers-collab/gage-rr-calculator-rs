@@ -1,0 +1,102 @@
+{
+  "design": {
+    "operators": 2,
+    "parts": 12,
+    "trials": 2
+  },
+  "file": "golden/inputs/wide12.csv",
+  "findings": [
+    {
+      "id": "GRR012",
+      "message": "study is smaller than the usual 10 parts x 3 operators x 3 trials",
+      "severity": "info"
+    },
+    {
+      "id": "GRR015",
+      "message": "avr needs 2 to 10 parts; avr skipped",
+      "severity": "info"
+    },
+    {
+      "id": "GRR013",
+      "message": "anova: interaction pooled (p 1.0000 >= alpha 0.05)",
+      "severity": "info"
+    }
+  ],
+  "methods": {
+    "anova": {
+      "components": {
+        "av": {
+          "pct_contribution": 0.012252,
+          "pct_study_var": 1.1069,
+          "std_dev": 0.014768,
+          "variance": 0.000218
+        },
+        "grr": {
+          "pct_contribution": 0.015508,
+          "pct_study_var": 1.245293,
+          "std_dev": 0.016614,
+          "variance": 0.000276
+        },
+        "op": {
+          "pct_contribution": 0.012252,
+          "pct_study_var": 1.1069,
+          "std_dev": 0.014768,
+          "variance": 0.000218
+        },
+        "part": {
+          "pct_contribution": 99.984492,
+          "pct_study_var": 99.992246,
+          "std_dev": 1.334049,
+          "variance": 1.779686
+        },
+        "po": {
+          "pct_contribution": 0.0,
+          "pct_study_var": 0.0,
+          "std_dev": 0.0,
+          "variance": 0.0
+        },
+        "rep": {
+          "pct_contribution": 0.003255,
+          "pct_study_var": 0.570551,
+          "std_dev": 0.007612,
+          "variance": 5.8e-05
+        },
+        "tot": {
+          "pct_contribution": 100.0,
+          "pct_study_var": 100.0,
+          "std_dev": 1.334152,
+          "variance": 1.779962
+        }
+      },
+      "details": {
+        "alpha": 0.05,
+        "df": {
+          "error": 24,
+          "operator": 1,
+          "part": 11,
+          "part_operator": 11
+        },
+        "f_po": 0.0,
+        "ms": {
+          "error": 8.5e-05,
+          "operator": 0.005292,
+          "part": 7.1188,
+          "part_operator": 0.0
+        },
+        "p_po": 1.0,
+        "pooled": true,
+        "ss": {
+          "error": 0.002028,
+          "operator": 0.005292,
+          "part": 78.3068,
+          "part_operator": 0.0,
+          "total": 78.31412
+        }
+      },
+      "grr_pct": 1.245293,
+      "method": "anova",
+      "ndc": 113,
+      "result": "acceptable"
+    }
+  }
+}

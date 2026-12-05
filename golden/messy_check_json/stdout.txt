@@ -1,0 +1,16 @@
+{
+  "design": {
+    "cells": 4,
+    "operators": 2,
+    "parts": 2,
+    "trials": 2
+  },
+  "file": "golden/inputs/messy.csv",
+  "findings": [
+    {
+      "id": "GRR012",
+      "message": "study is smaller than the usual 10 parts x 3 operators x 3 trials",
+      "severity": "info"
+    }
+  ]
+}

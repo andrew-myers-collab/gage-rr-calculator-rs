@@ -1,0 +1,4 @@
+study
+golden/inputs/outlier_range.csv
+--format
+json

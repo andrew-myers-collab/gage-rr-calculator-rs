@@ -1,0 +1,17 @@
+[package]
+name = "gage-rr-calculator-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Gage R&R study calculator (average-and-range and ANOVA), a Rust port of gage-rr-calculator"
+publish = false
+
+[lib]
+name = "gagerr"
+path = "src/lib.rs"
+
+[[bin]]
+name = "grr"
+path = "src/main.rs"
+
+[dependencies]

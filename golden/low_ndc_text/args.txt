@@ -1,0 +1,4 @@
+study
+golden/inputs/low_ndc.csv
+--tolerance
+0.5

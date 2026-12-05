@@ -1,0 +1,4 @@
+study
+golden/inputs/perfect.csv
+--format
+json
