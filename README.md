@@ -1,5 +1,7 @@
 # gage-rr-calculator-rs
 
+[![ci](https://github.com/andrew-myers-collab/gage-rr-calculator-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gage-rr-calculator-rs/actions/workflows/ci.yml)
+
 A Rust port of `gage-rr-calculator` (Python). A gage repeatability and reproducibility (Gage R&R) study is often done in a spreadsheet with copied constants. A wrong constant, a missing trial, or a range outlier then gives a wrong %GRR that nobody sees. This tool reads a crossed study data set (parts x operators x trials), checks the design, calculates the study with the average-and-range method and the ANOVA method, and prints the variance components, %GRR, number of distinct categories (ndc), and a result band: acceptable, marginal, or not acceptable. It has the same rules, rule IDs, rounding, and exit codes as the original, and it gives the same results on the same synthetic data. It uses the Rust standard library only (no crates).
 
 ## Quick start
